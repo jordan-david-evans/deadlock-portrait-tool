@@ -8,6 +8,8 @@ Swap any Deadlock hero portrait for your own picture, then export a mod that is 
 - Any size works. The tool resizes your picture to the exact size the game uses, and PNGs keep their transparency.
 - It only changes pictures, so it works in online matches. Only you see your portraits.
 
+![The Deadlock Portrait Tool window, with six of Infernus's portraits replaced by a demo picture](docs/images/app.png)
+
 ## Portrait states
 
 | State | Where it shows up | Seen in game |
@@ -22,6 +24,10 @@ Swap any Deadlock hero portrait for your own picture, then export a mod that is 
 | Weapon | Weapon picture on the hero page | Not yet |
 
 "Seen in game" comes from a practice match on 2026-12-15 using test pictures. The other rows are based on how the game's files use each picture.
+
+![In-game check with labelled test pictures: CARD on the team bar, CRIT on a low-health enemy, SMALL in the kill feed and MM on the minimap](docs/images/ingame-check.png)
+
+*The in-game check used plain labelled test pictures: CARD on the team bar, CRIT on a low-health enemy, SMALL in the kill feed (bottom left) and MM on the minimap.*
 
 **Tip:** you'll see the change most during matches if you replace the **Hero card** and **Card: low health** together, so the portrait doesn't switch back to the stock art when the hero gets hurt.
 
@@ -38,6 +44,8 @@ Unreleased heroes are hidden unless you tick **Show unreleased heroes**.
    - **Fill** crops the edges, **Fit** keeps the whole picture, and **Stretch** stretches it to the shape.
    - Drag the preview to move your picture and use the scroll wheel to zoom.
    - **Use one picture for all portraits** sets the same picture for every portrait state of that hero (not the background or weapon).
+
+   ![The Adjust window: a large preview of your picture at the game's shape, the original portrait, fit options and zoom and position sliders](docs/images/adjust.png)
 4. Click **Install into Deadlock**, then restart the game if it was open.
 
 To remove the mod, click **Uninstall**, or delete the `pakXX_dir.vpk` the tool made in `Deadlock/game/citadel/addons/`.
