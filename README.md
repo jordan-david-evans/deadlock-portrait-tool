@@ -25,8 +25,10 @@ Unreleased heroes are hidden unless you tick **Show unreleased heroes**.
 
 ## How to use it
 
-1. Download `DeadlockPortraitTool.exe` from [Releases](../../releases) and run it. You don't need to install anything.
+1. Download `DeadlockPortraitTool-vX.Y.Z-windows.zip` from [Releases](../../releases). Unzip the whole folder, then run `DeadlockPortraitTool.exe` inside it. You don't need to install anything.
+   - Keep the `.exe` next to its `_internal` folder.
    - Windows SmartScreen may warn you because the app isn't signed. Click **More info**, then **Run anyway**.
+   - Each release lists SHA-256 checksums in `SHA256SUMS.txt`, so you can check your download.
 2. The tool finds your Deadlock folder by itself. If it doesn't, click **Change...** and pick the `Deadlock` folder inside `steamapps/common`.
 3. Pick a hero, then click any portrait and choose your picture.
    - **Fill** crops the edges, **Fit** keeps the whole picture, and **Stretch** stretches it to the shape.
@@ -59,6 +61,13 @@ The tool reads the stock portrait textures straight from your own game files (`p
 
 Some small icons also exist as recompiled BC7 copies (for example `inferno_sm_psd_681d8fde.vtex_c`). The tool replaces those too, so the new picture shows up everywhere.
 
+## Licence and credits
+
+- Deadlock Portrait Tool is open source under the [MIT licence](LICENSE).
+- The Windows app bundles Python, Tcl/Tk, zlib, libffi, Pillow (with its image libraries) and the PyInstaller bootloader. Their licences are in `THIRD_PARTY_NOTICES.txt` inside the release zip.
+- Deadlock and its portrait art belong to Valve. The tool ships none of Valve's files: it reads them from your own install.
+- The code was written with the help of Claude (Anthropic) through [Claude Code](https://claude.com/claude-code).
+
 ## Running from source
 
 ```powershell
@@ -67,7 +76,9 @@ uv run deadlock-portrait-tool-gui                  # the app
 uv run deadlock-portrait-tool heroes               # list heroes and their states
 uv run deadlock-portrait-tool build my.dlportraits -o pak01_dir.vpk --install
 uv run pytest                                      # tests (some use your game files when found)
-uv run python tools/build_exe.py                   # builds dist/DeadlockPortraitTool.exe
+uv run python tools/package_release.py             # builds the app, self-tests it, makes release/ zips
 ```
+
+`package_release.py` builds a folder version of the app, which antivirus tools flag less often than a single `.exe`. It leaves out Python modules the app doesn't use, runs the packaged app's self-test, then writes the Windows zip (with `README.txt`, `LICENSE.txt` and `THIRD_PARTY_NOTICES.txt`), a source zip of the commit and `SHA256SUMS.txt`. Commit first, so the source zip matches.
 
 When a patch adds heroes, the app still finds their portraits by file name. To refresh the bundled hero table with proper names and every state, decompile `scripts/heroes.vdata_c` with Source 2 Viewer and run `tools/gen_hero_table.py` (see the script's docstring).

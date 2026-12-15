@@ -1,4 +1,4 @@
-﻿[project]
+[project]
 name = "deadlock-portrait-tool"
 version = "1.0.0"
 description = "Replace Deadlock hero portraits with your own pictures and export a ready-to-use VPK."

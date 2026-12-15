@@ -611,6 +611,10 @@ class App:
 
 
 def main() -> int:
+    if os.environ.get("PORTRAIT_TOOL_SELFTEST"):
+        from .selftest import run
+
+        return run(os.environ["PORTRAIT_TOOL_SELFTEST"])
     if sys.platform == "win32":
         try:
             import ctypes

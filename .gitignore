@@ -8,3 +8,4 @@ dist/
 *.vpk
 *.vpk.tmp
 *.dlportraits
+release/
