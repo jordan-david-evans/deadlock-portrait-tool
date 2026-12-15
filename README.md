@@ -10,20 +10,20 @@ Swap any Deadlock hero portrait for your own picture, then export a mod that is 
 
 ## Portrait states
 
-| State | Where it shows up |
-| --- | --- |
-| Hero card | Main portrait: the team bar at the top of the screen in a match (greyed out with a timer while the hero is dead) |
-| Card: low health | Team-bar portrait while that hero is low on health |
-| Card: got a kill | Team-bar portrait after that hero gets a kill |
-| Small icon | Kill feed, scoreboard, party and match history |
-| Minimap icon | The hero's icon on the minimap (other heroes; your own hero is an arrow) and off-screen markers |
-| Tall portrait | Narrow portrait used in a few menus, such as reporting a player |
-| Background | Large art behind the hero on the hero page |
-| Weapon | Weapon picture on the hero page |
+| State | Where it shows up | Seen in game |
+| --- | --- | --- |
+| Hero card | Main portrait: the team bar at the top of the screen in a match (greyed out with a timer while the hero is dead) | Yes |
+| Card: low health | Team-bar portrait while that hero is low on health, with a red "CRITICAL" tag | Yes |
+| Card: got a kill | Team-bar portrait after that hero gets a kill | Not yet |
+| Small icon | Kill feed, scoreboard, party and match history | Yes (kill feed) |
+| Minimap icon | The hero's icon on the minimap and off-screen markers. Your own hero shows as an arrow, so you only see this on other players. | Yes |
+| Tall portrait | Narrow portrait used in a few menus, such as reporting a player | Not yet |
+| Background | Large art behind the hero on the hero page | Not yet |
+| Weapon | Weapon picture on the hero page | Not yet |
 
-Checked in a practice match on 2026-12-15: hero card, low health, small icon and minimap icon were seen in
-those places. The kill, tall-portrait, background and weapon rows come from the game files and were not
-seen on screen in that test.
+"Seen in game" comes from a practice match on 2026-12-15 using test pictures. The other rows are based on how the game's files use each picture.
+
+**Tip:** you'll see the change most during matches if you replace the **Hero card** and **Card: low health** together, so the portrait doesn't switch back to the stock art when the hero gets hurt.
 
 Unreleased heroes are hidden unless you tick **Show unreleased heroes**.
 
@@ -64,6 +64,14 @@ The tool reads the stock portrait textures straight from your own game files (`p
 3. Packs everything into a single VPK v2 file, along with a small `portrait_tool/manifest.json`. The manifest lets the tool find and replace its own install later.
 
 Some small icons also exist as recompiled BC7 copies (for example `inferno_sm_psd_681d8fde.vtex_c`). The tool replaces those too, so the new picture shows up everywhere.
+
+## Changelog
+
+- **Unreleased**
+  - Corrected where each portrait state shows up, based on an in-game check.
+  - The "Top bar" state is now called "Tall portrait", because the game doesn't use it on the top bar. Saved projects still open as before.
+- **1.0.0** (2026-12-15)
+  - First release.
 
 ## Licence and credits
 
