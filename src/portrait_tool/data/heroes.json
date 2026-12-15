@@ -1,0 +1,903 @@
+{
+ "heroes": [
+  {
+   "key": "hero_atlas",
+   "name": "Abrams",
+   "prefix": "bull",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/bull_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/bull_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/bull_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/bull_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/bull_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/bull_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/bull_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/abrams_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_fencer",
+   "name": "Apollo",
+   "prefix": "fencer",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/fencer_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/fencer_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/fencer_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/fencer_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/fencer_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/fencer_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/fencer_rapier_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/fencer_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_baba",
+   "name": "Baba",
+   "prefix": "baba",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/baba_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/baba_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/baba_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/baba_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/baba_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/baba_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/baba_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/baba_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_bebop",
+   "name": "Bebop",
+   "prefix": "bebop",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/bebop_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/bebop_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/bebop_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/bebop_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/bebop_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/bebop_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/bebop_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/bebop_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_punkgoat",
+   "name": "Billy",
+   "prefix": "punkgoat",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/punkgoat_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/punkgoat_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/punkgoat_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/punkgoat_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/punkgoat_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/punkgoat_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/punkgoat_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/billy_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_nano",
+   "name": "Calico",
+   "prefix": "nano",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/nano_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/nano_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/nano_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/nano_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/nano_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/nano_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/nano_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/calico_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_unicorn",
+   "name": "Celeste",
+   "prefix": "unicorn",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/unicorn_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/unicorn_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/unicorn_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/unicorn_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/unicorn_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/unicorn_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/unicorn_baton_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/unicorn_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_deadpack",
+   "name": "Deadman Danny",
+   "prefix": "deadpack",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/deadpack_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/deadpack_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/deadpack_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/deadpack_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/deadpack_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/deadpack_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/deadpack_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/deadpack_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_drifter",
+   "name": "Drifter",
+   "prefix": "drifter",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/drifter_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/drifter_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/drifter_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/drifter_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/drifter_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/drifter_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/drifter_claw_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/drifter_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_dynamo",
+   "name": "Dynamo",
+   "prefix": "sumo",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/sumo_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/sumo_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/sumo_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/sumo_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/sumo_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/sumo_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/dynamo_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/dynamo_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_necro",
+   "name": "Graves",
+   "prefix": "necro",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/necro_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/necro_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/necro_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/necro_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/necro_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/necro_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/necro_hand_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/necro_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_orion",
+   "name": "Grey Talon",
+   "prefix": "archer",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/archer_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/archer_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/archer_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/archer_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/archer_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/archer_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/archer_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/grey_talon_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_haze",
+   "name": "Haze",
+   "prefix": "haze",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/haze_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/haze_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/haze_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/haze_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/haze_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/haze_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/haze_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/haze_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_astro",
+   "name": "Holliday",
+   "prefix": "astro",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/astro_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/astro_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/astro_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/astro_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/astro_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/astro_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/astro_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/astro_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_inferno",
+   "name": "Infernus",
+   "prefix": "inferno",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/inferno_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/inferno_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/inferno_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/inferno_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/inferno_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/inferno_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/inferno_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/infernus_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_tengu",
+   "name": "Ivy",
+   "prefix": "tengu",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/tengu_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/tengu_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/tengu_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/tengu_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/tengu_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/tengu_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/ivy_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/ivy_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_kelvin",
+   "name": "Kelvin",
+   "prefix": "kelvin",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/kelvin_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/kelvin_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/kelvin_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/kelvin_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/kelvin_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/kelvin_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/kelvin_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/kelvin_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_ghost",
+   "name": "Lady Geist",
+   "prefix": "spectre",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/spectre_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/spectre_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/spectre_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/spectre_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/spectre_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/spectre_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/spectre_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/geist_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_lash",
+   "name": "Lash",
+   "prefix": "lash",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/lash_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/lash_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/lash_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/lash_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/lash_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/lash_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/lash_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/lash_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_forge",
+   "name": "McGinnis",
+   "prefix": "engineer",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/engineer_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/engineer_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/engineer_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/engineer_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/engineer_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/engineer_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/engineer_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/mcginnis_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_vampirebat",
+   "name": "Mina",
+   "prefix": "vampirebat",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/vampirebat_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/vampirebat_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/vampirebat_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/vampirebat_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/vampirebat_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/vampirebat_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/vampirebat_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/mina_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_mirage",
+   "name": "Mirage",
+   "prefix": "mirage",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/mirage_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/mirage_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/mirage_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/mirage_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/mirage_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/mirage_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/mirage_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/mirage_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_krill",
+   "name": "Mo & Krill",
+   "prefix": "digger",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/digger_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/digger_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/digger_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/digger_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/digger_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/digger_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/digger_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/krill_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_nurse",
+   "name": "Nurse Harrow",
+   "prefix": "nurse",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/nurse_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/nurse_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/nurse_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/nurse_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/nurse_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/nurse_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/nurse_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/nurse_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_bookworm",
+   "name": "Paige",
+   "prefix": "bookworm",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/bookworm_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/bookworm_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/bookworm_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/bookworm_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/bookworm_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/bookworm_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/bookworm_gun_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_chrono",
+   "name": "Paradox",
+   "prefix": "chrono",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/chrono_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/chrono_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/chrono_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/chrono_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/chrono_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/chrono_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/chrono_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/paradox_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_synth",
+   "name": "Pocket",
+   "prefix": "synth",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/synth_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/synth_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/synth_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/synth_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/synth_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/synth_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/synth_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/pocket_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_ratking",
+   "name": "Rat King",
+   "prefix": "ratking",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/ratking_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/ratking_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/ratking_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/ratking_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/ratking_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/ratking_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/ratking_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/ratking_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_familiar",
+   "name": "Rem",
+   "prefix": "familiar",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/familiar_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/familiar_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/familiar_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/familiar_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/familiar_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/familiar_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/familiar_candle_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/familiar_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_gigawatt",
+   "name": "Seven",
+   "prefix": "gigawatt",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/gigawatt_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/gigawatt_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/gigawatt_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/gigawatt_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/gigawatt_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/gigawatt_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/gigawatt_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/seven_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_shiv",
+   "name": "Shiv",
+   "prefix": "shiv",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/shiv_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/shiv_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/shiv_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/shiv_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/shiv_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/shiv_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/shiv_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/shiv_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_werewolf",
+   "name": "Silver",
+   "prefix": "werewolf",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/werewolf_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/werewolf_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/werewolf_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/werewolf_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/werewolf_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/werewolf_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/werewolf_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/werewolf_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_magician",
+   "name": "Sinclair",
+   "prefix": "magician",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/magician_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/magician_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/magician_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/magician_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/magician_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/magician_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/magician_wand_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/magician_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_chessmaster",
+   "name": "Solomon",
+   "prefix": "chessmaster",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/chessmaster_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/chessmaster_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/chessmaster_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/chessmaster_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/chessmaster_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/chessmaster_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/chessmaster_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/chessmaster_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_doorman",
+   "name": "The Doorman",
+   "prefix": "doorman",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/doorman_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/doorman_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/doorman_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/doorman_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/doorman_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/doorman_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/doorman_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/doorman_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_priest",
+   "name": "Venator",
+   "prefix": "priest",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/priest_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/priest_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/priest_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/priest_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/priest_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/priest_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/priest_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/priest_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_frank",
+   "name": "Victor",
+   "prefix": "frank",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/frank_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/frank_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/frank_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/frank_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/frank_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/frank_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/frank_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/victor_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_hornet",
+   "name": "Vindicta",
+   "prefix": "hornet",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/hornet_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/hornet_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/hornet_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/hornet_sm_png.vtex_c",
+    "minimap": "panorama/images/heroes/hornet_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/hornet_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/hornet_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/vindicta_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_artist",
+   "name": "Violet",
+   "prefix": "artist",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/artist_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/artist_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/artist_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/artist_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/artist_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/artist_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/artist_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/artist_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_viscous",
+   "name": "Viscous",
+   "prefix": "viscous",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/viscous_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/viscous_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/viscous_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/viscous_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/viscous_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/viscous_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/viscous_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/viscous_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_viper",
+   "name": "Vyper",
+   "prefix": "kali",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/kali_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/kali_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/kali_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/kali_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/kali_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/kali_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/viper_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/vyper_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_warden",
+   "name": "Warden",
+   "prefix": "warden",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/warden_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/warden_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/warden_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/warden_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/warden_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/warden_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/warden_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/warden_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_wraith",
+   "name": "Wraith",
+   "prefix": "wraith",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/wraith_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/wraith_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/wraith_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/wraith_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/wraith_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/wraith_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/wraith_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/wraith_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_yamato",
+   "name": "Yamato",
+   "prefix": "yamato",
+   "released": true,
+   "images": {
+    "card": "panorama/images/heroes/yamato_card_psd.vtex_c",
+    "card_critical": "panorama/images/heroes/yamato_card_critical_psd.vtex_c",
+    "card_gloat": "panorama/images/heroes/yamato_card_gloat_psd.vtex_c",
+    "small": "panorama/images/heroes/yamato_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/yamato_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/yamato_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/yamato_gun_psd.vtex_c",
+    "background": "panorama/images/heroes/backgrounds/yamato_bg_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_cadence",
+   "name": "Cadence",
+   "prefix": "caden",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/cadence_sm_psd.vtex_c",
+    "small": "panorama/images/heroes/cadence_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/cadence_mm_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_druid",
+   "name": "Druid",
+   "prefix": "druid",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/druid_card_psd.vtex_c",
+    "small": "panorama/images/heroes/druid_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/druid_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/druid_vertical_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_slork",
+   "name": "Fathom",
+   "prefix": "slork",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/slork_card_psd.vtex_c",
+    "small": "panorama/images/heroes/slork_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/slork_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/slork_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/fathom_gun_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_fortuna",
+   "name": "Fortuna",
+   "prefix": "fortuna",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/fortuna_card_psd.vtex_c",
+    "small": "panorama/images/heroes/fortuna_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/fortuna_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/fortuna_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/wraith_gun_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_graf",
+   "name": "Graf",
+   "prefix": "graf",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/graf_card_psd.vtex_c",
+    "small": "panorama/images/heroes/graf_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/graf_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/graf_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/deadpack_gun_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_gunslinger",
+   "name": "Gunslinger",
+   "prefix": "gunsling",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/gunslinger_sm_psd.vtex_c",
+    "small": "panorama/images/heroes/gunslinger_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/gunslinger_mm_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_kali",
+   "name": "Kali",
+   "prefix": "kali",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/kali_card_psd.vtex_c",
+    "small": "panorama/images/heroes/kali_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/kali_mm_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_operative",
+   "name": "Raven",
+   "prefix": "operative",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/operative_card_psd.vtex_c",
+    "small": "panorama/images/heroes/operative_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/operative_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/operative_vertical_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_rutger",
+   "name": "Rutger",
+   "prefix": "rutger",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/rutger_card_psd.vtex_c",
+    "small": "panorama/images/heroes/rutger_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/rutger_mm_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_skyrunner",
+   "name": "Skyrunner",
+   "prefix": "skyrunner",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/skyrunner_card_psd.vtex_c",
+    "small": "panorama/images/heroes/skyrunner_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/skyrunner_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/skyrunner_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/lash_gun_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_swan",
+   "name": "Swan",
+   "prefix": "swan",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/swan_card_psd.vtex_c",
+    "small": "panorama/images/heroes/swan_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/swan_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/swan_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/chrono_gun_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_yakuza",
+   "name": "The Boss",
+   "prefix": "yaku",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/yakuza_sm_psd.vtex_c",
+    "small": "panorama/images/heroes/yakuza_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/yakuza_mm_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_thumper",
+   "name": "Thumper",
+   "prefix": "thump",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/thumper_sm_psd.vtex_c",
+    "small": "panorama/images/heroes/thumper_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/thumper_mm_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_trapper",
+   "name": "Trapper",
+   "prefix": "trapper",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/trapper_card_psd.vtex_c",
+    "small": "panorama/images/heroes/trapper_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/trapper_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/trapper_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/trapper_gun_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_vandal",
+   "name": "Vandal",
+   "prefix": "vandal",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/vandal_card_psd.vtex_c",
+    "small": "panorama/images/heroes/vandal_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/vandal_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/vandal_vertical_psd.vtex_c",
+    "weapon": "panorama/images/heroes/guns/ivy_gun_psd.vtex_c"
+   }
+  },
+  {
+   "key": "hero_wrecker",
+   "name": "Wrecker",
+   "prefix": "wrecker",
+   "released": false,
+   "images": {
+    "card": "panorama/images/heroes/wrecker_card_psd.vtex_c",
+    "small": "panorama/images/heroes/wrecker_sm_psd.vtex_c",
+    "minimap": "panorama/images/heroes/wrecker_mm_psd.vtex_c",
+    "topbar": "panorama/images/heroes/wrecker_vertical_psd.vtex_c"
+   }
+  }
+ ],
+ "ignored_prefixes": [
+  "werewolf_wolf"
+ ]
+}
