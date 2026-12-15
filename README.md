@@ -8,7 +8,9 @@ Swap any Deadlock hero portrait for your own picture, then export a mod that is 
 - Any size works. The tool resizes your picture to the exact size the game uses, and PNGs keep their transparency.
 - It only changes pictures, so it works in online matches. Only you see your portraits.
 
-![The Deadlock Portrait Tool window, with six of Infernus's portraits replaced by a demo picture](docs/images/app.png)
+![The Deadlock Portrait Tool window, with six of Infernus's portraits replaced by edited versions of his own art](docs/images/app.png)
+
+*Example edits made from Infernus's own portraits: a hue shift (green), a content-aware "inflation" (squeezed with seam carving, then stretched back so the hero puffs up), and both together.*
 
 ## Portrait states
 
@@ -45,7 +47,7 @@ Unreleased heroes are hidden unless you tick **Show unreleased heroes**.
    - Drag the preview to move your picture and use the scroll wheel to zoom.
    - **Use one picture for all portraits** sets the same picture for every portrait state of that hero (not the background or weapon).
 
-   ![The Adjust window: a large preview of your picture at the game's shape, the original portrait, fit options and zoom and position sliders](docs/images/adjust.png)
+   ![The Adjust window: a large preview of the inflated kill card at the game's shape, the original portrait, fit options and zoom and position sliders](docs/images/adjust.png)
 4. Click **Install into Deadlock**, then restart the game if it was open.
 
 To remove the mod, click **Uninstall**, or delete the `pakXX_dir.vpk` the tool made in `Deadlock/game/citadel/addons/`.
