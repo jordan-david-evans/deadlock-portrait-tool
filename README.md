@@ -12,14 +12,18 @@ Swap any Deadlock hero portrait for your own picture, then export a mod that is 
 
 | State | Where it shows up |
 | --- | --- |
-| Hero card | Main portrait: hero select and your in-game portrait |
-| Card: low health | Your in-game portrait while you are low on health |
-| Card: got a kill | Your in-game portrait right after a kill |
-| Small icon | Scoreboard, kill feed, party and match history |
-| Minimap icon | The hero's dot on the minimap |
-| Top bar | Team bar at the top of the screen |
+| Hero card | Main portrait: the team bar at the top of the screen in a match (greyed out with a timer while the hero is dead) |
+| Card: low health | Team-bar portrait while that hero is low on health |
+| Card: got a kill | Team-bar portrait after that hero gets a kill |
+| Small icon | Kill feed, scoreboard, party and match history |
+| Minimap icon | The hero's icon on the minimap (other heroes; your own hero is an arrow) and off-screen markers |
+| Tall portrait | Narrow portrait used in a few menus, such as reporting a player |
 | Background | Large art behind the hero on the hero page |
 | Weapon | Weapon picture on the hero page |
+
+Checked in a practice match on 2026-12-15: hero card, low health, small icon and minimap icon were seen in
+those places. The kill, tall-portrait, background and weapon rows come from the game files and were not
+seen on screen in that test.
 
 Unreleased heroes are hidden unless you tick **Show unreleased heroes**.
 
