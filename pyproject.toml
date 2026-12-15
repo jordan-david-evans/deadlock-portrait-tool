@@ -1,6 +1,6 @@
 [project]
 name = "deadlock-portrait-tool"
-version = "1.0.0"
+version = "1.0.1"
 description = "Replace Deadlock hero portraits with your own pictures and export a ready-to-use VPK."
 readme = "README.md"
 requires-python = ">=3.10"

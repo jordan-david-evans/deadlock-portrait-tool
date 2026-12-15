@@ -67,7 +67,7 @@ Some small icons also exist as recompiled BC7 copies (for example `inferno_sm_ps
 
 ## Changelog
 
-- **Unreleased**
+- **1.0.1** (2026-12-15)
   - Corrected where each portrait state shows up, based on an in-game check.
   - The "Top bar" state is now called "Tall portrait", because the game doesn't use it on the top bar. Saved projects still open as before.
 - **1.0.0** (2026-12-15)
