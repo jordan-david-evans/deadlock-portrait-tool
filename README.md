@@ -1,1 +1,73 @@
-# deadlock-portrait-tool
+# Deadlock Portrait Tool
+
+Swap any Deadlock hero portrait for your own picture, then export a mod that is ready to use. You don't need any modding experience.
+
+- Choose a picture for any hero, in any portrait state.
+- Move and zoom it with a live preview.
+- Click **Install into Deadlock** to install it, or **Export VPK** to get the file.
+- Any size works. The tool resizes your picture to the exact size the game uses, and PNGs keep their transparency.
+- It only changes pictures, so it works in online matches. Only you see your portraits.
+
+## Portrait states
+
+| State | Where it shows up |
+| --- | --- |
+| Hero card | Main portrait: hero select and your in-game portrait |
+| Card: low health | Your in-game portrait while you are low on health |
+| Card: got a kill | Your in-game portrait right after a kill |
+| Small icon | Scoreboard, kill feed, party and match history |
+| Minimap icon | The hero's dot on the minimap |
+| Top bar | Team bar at the top of the screen |
+| Background | Large art behind the hero on the hero page |
+| Weapon | Weapon picture on the hero page |
+
+Unreleased heroes are hidden unless you tick **Show unreleased heroes**.
+
+## How to use it
+
+1. Download `DeadlockPortraitTool.exe` from [Releases](../../releases) and run it. You don't need to install anything.
+   - Windows SmartScreen may warn you because the app isn't signed. Click **More info**, then **Run anyway**.
+2. The tool finds your Deadlock folder by itself. If it doesn't, click **Change...** and pick the `Deadlock` folder inside `steamapps/common`.
+3. Pick a hero, then click any portrait and choose your picture.
+   - **Fill** crops the edges, **Fit** keeps the whole picture, and **Stretch** stretches it to the shape.
+   - Drag the preview to move your picture and use the scroll wheel to zoom.
+   - **Use one picture for all portraits** sets the same picture for every portrait state of that hero (not the background or weapon).
+4. Click **Install into Deadlock**, then restart the game if it was open.
+
+To remove the mod, click **Uninstall**, or delete the `pakXX_dir.vpk` the tool made in `Deadlock/game/citadel/addons/`.
+
+### Sharing and backups
+
+- **Save project...** writes one `.dlportraits` file with your choices and your pictures inside. Send it to a friend, and they can **Open project...** it and edit it further.
+- **Export VPK...** gives you just the finished mod file. To use it by hand, put it in `Deadlock/game/citadel/addons/` as `pakXX_dir.vpk`, choosing a number no other mod is using.
+- Your work is saved automatically between runs.
+
+## Good to know
+
+- **After a game update:** if Valve changes the portraits, click **Install into Deadlock** again to rebuild the mod against the new files.
+- **Other portrait mods:** if two mods replace the same picture, the one with the lower `pakXX` number wins.
+- **Backgrounds are big:** each one is about 38 MB, because the game stores them uncompressed at 4096 x 2312.
+- **What it changes on your PC:** it copies one `pakXX_dir.vpk` into `game/citadel/addons/`. If addons aren't switched on yet, it adds the standard `Game citadel/addons` line to `gameinfo.gi` and keeps a backup next to it called `gameinfo.gi.portrait_tool_backup`. It never edits game settings (ConVars).
+
+## How it works
+
+The tool reads the stock portrait textures straight from your own game files (`pak01_dir.vpk`), so no Valve art ships with it. For each picture you choose, it:
+
+1. Resizes and places your picture at the stock texture's exact size.
+2. Keeps the stock file's resource blocks and header, and replaces only the pixel data (uncompressed BGRA8888, with the same mip count).
+3. Packs everything into a single VPK v2 file, along with a small `portrait_tool/manifest.json`. The manifest lets the tool find and replace its own install later.
+
+Some small icons also exist as recompiled BC7 copies (for example `inferno_sm_psd_681d8fde.vtex_c`). The tool replaces those too, so the new picture shows up everywhere.
+
+## Running from source
+
+```powershell
+uv sync --extra dev
+uv run deadlock-portrait-tool-gui                  # the app
+uv run deadlock-portrait-tool heroes               # list heroes and their states
+uv run deadlock-portrait-tool build my.dlportraits -o pak01_dir.vpk --install
+uv run pytest                                      # tests (some use your game files when found)
+uv run python tools/build_exe.py                   # builds dist/DeadlockPortraitTool.exe
+```
+
+When a patch adds heroes, the app still finds their portraits by file name. To refresh the bundled hero table with proper names and every state, decompile `scripts/heroes.vdata_c` with Source 2 Viewer and run `tools/gen_hero_table.py` (see the script's docstring).

@@ -1,0 +1,29 @@
+﻿[project]
+name = "deadlock-portrait-tool"
+version = "1.0.0"
+description = "Replace Deadlock hero portraits with your own pictures and export a ready-to-use VPK."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "pyinstaller>=6"]
+
+[project.scripts]
+deadlock-portrait-tool = "portrait_tool.cli:main"
+
+[project.gui-scripts]
+deadlock-portrait-tool-gui = "portrait_tool.gui:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+portrait_tool = ["data/*.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
